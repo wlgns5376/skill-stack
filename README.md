@@ -20,3 +20,7 @@ cd skill-stack
 ## 스킬 추가
 
 `skills/<이름>/SKILL.md`를 만들고 위 표에 한 줄을 더한 뒤 `./install.sh <이름>`을 실행합니다. 토큰, 웹훅 주소 같은 비밀값은 넣지 않습니다.
+
+## 라이선스
+
+[MIT](LICENSE)
